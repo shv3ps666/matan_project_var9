@@ -1,0 +1,26 @@
+{
+  "project": "Вариант 9. Экстремум функции: сколько серверов арендовать в облаке",
+  "base_parameters": {
+    "a_rent_per_hour_usd": 2.0,
+    "b_loss_coeff_usd_server_per_hour": 250.0,
+    "days_in_month": 30,
+    "hours_per_day": 24,
+    "budget_limit_usd_per_hour": 50.0
+  },
+  "experiments": {
+    "tariff_values_usd_per_hour": [1.0, 2.0, 3.0, 4.0, 8.0],
+    "family_curve_tariffs": [1.0, 2.0, 4.0, 8.0],
+    "traffic_multiplier": 4.0
+  },
+  "autoscaling_simulation": {
+    "fixed_avg_servers": 11,
+    "fixed_peak_servers": 21,
+    "base_night_b": 90.0,
+    "day_bump_b": 260.0,
+    "day_bump_center_hour": 13.0,
+    "day_bump_sigma": 3.2,
+    "evening_peak_b": 720.0,
+    "evening_peak_center_hour": 20.0,
+    "evening_peak_sigma": 2.2
+  }
+}
